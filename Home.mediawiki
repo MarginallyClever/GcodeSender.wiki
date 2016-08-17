@@ -1,0 +1,15 @@
+== About ==
+
+Sending a line of GCODE to your CNC machine is good.  Sending thousands of lines is tedious and difficult.  The perfect job for a machine!
+GcodeSender can function as an Arduino serial monitor and can also send files one line at a time to your CNC machine.
+
+== Download ==
+To get the code please visit [https://github.com/MarginallyClever/gcodesender the Github repository].
+
+== Use ==
+
+''add more here''
+
+== See Also ==
+
+* [https://github.com/MarginallyClever/GcodeCNCDemo GcodeCNCDemo] - Teaching your Arduino to understand gcode
